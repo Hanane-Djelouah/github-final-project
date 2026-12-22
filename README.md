@@ -9,3 +9,4 @@ Input:
    r, annual rate of interest
 Output
    simple interest = p*t*r/100
+https://github.com/Hanane-Djelouah/github-final-project/tree/main
